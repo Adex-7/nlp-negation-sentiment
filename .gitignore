@@ -3,6 +3,10 @@ Ahmed.md
 Yasir.md
 Walid.md
 
+# Code hand-off files and Ahmed's private full notebook (never commit)
+*_code_part.py
+sentiment_negation_FULL.ipynb
+
 # Python / Jupyter
 __pycache__/
 *.pyc
