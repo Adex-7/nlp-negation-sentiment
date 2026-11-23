@@ -1,9 +1,12 @@
-# Pin exact versions (package==x.y.z) after the first successful full run.
-# Use the versions printed by the Setup cell of the notebook.
-pandas
-numpy
-scikit-learn
-matplotlib
-sentence-transformers
-torch
-jupyter
+# Versions printed by the Setup cell of the notebook (tested run: Windows 11, Python 3.13.5, RTX 4070 SUPER).
+# Install the CUDA build of PyTorch FIRST (see README "How to run"); pip then keeps it, because 2.14.1+cu130 satisfies torch==2.14.1.
+# Without a GPU, this file alone installs the CPU build of torch and the notebook still runs (slower).
+pandas==3.1.1
+numpy==2.5.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+sentence-transformers==6.3.0
+transformers==5.24.0
+torch==2.14.1
+jupyter==1.1.1
+ipykernel==7.4.0

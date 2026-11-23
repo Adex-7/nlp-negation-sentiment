@@ -27,7 +27,41 @@ TF-IDF with logistic regression or pretrained sentence embeddings with logistic 
 
 ## How to run
 
-_To be completed by Ahmed when the notebook is finished (environment, install command, run order, expected runtime)._
+The notebook runs in **local Jupyter** (JupyterLab, Notebook or VS Code), not Colab.
+
+**Tested on:** Windows 11, Python 3.13.5, NVIDIA GeForce RTX 4070 SUPER (12 GB), CUDA 13.0, torch 2.14.1.
+
+1. Clone the repository and enter it:
+   ```
+   git clone https://github.com/Adex-7/nlp-negation-sentiment.git
+   cd nlp-negation-sentiment
+   ```
+2. Create and activate a virtual environment:
+   ```
+   python -m venv .venv
+   .venv\Scripts\activate          # Windows  (Linux/macOS: source .venv/bin/activate)
+   ```
+3. Install the **CUDA build of PyTorch first**. A plain `pip install torch` on Windows installs the CPU-only build. The command we used (from https://pytorch.org/get-started/locally/):
+   ```
+   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
+   ```
+   No NVIDIA GPU? Skip this step (or use `--index-url https://download.pytorch.org/whl/cpu`).
+4. Install the other packages (pinned versions):
+   ```
+   pip install -r requirements.txt
+   ```
+5. Start Jupyter (`jupyter lab`), open `sentiment_negation.ipynb` and run **Kernel → Restart & Run All**.
+   The Setup cell prints the package versions and the device; on a GPU machine it should say `Device: cuda`.
+
+**Data:** the three UCI files are committed in `data/`. If they are missing, the notebook downloads them from UCI automatically.
+
+**Models:** the two sentence-embedding checkpoints (`all-MiniLM-L6-v2`, about 90 MB, and `all-mpnet-base-v2`, about 440 MB) download from Hugging Face on the first run, so the first run needs internet. Later runs use the local cache.
+
+**Expected runtime (RTX 4070 SUPER):** about 25 seconds for Restart & Run All once the models are cached, about 1 minute on the first run plus the model download. It also runs on a **CPU only**: the pipeline is the same, only sentence encoding is slower (expect a few minutes).
+
+**Outputs:** every figure is saved to `report/figures/` and every table to `report/results/` (fixed file names, used by the report and the slides). The committed outputs come from the RTX 4070 SUPER run. A CPU-only run gives the same pipeline, but the embeddings may differ by tiny floating-point amounts, so a few probabilities can differ in the last decimals.
+
+**Reproducibility:** `RANDOM_STATE = 42` everywhere, relative paths only, no `input()` (the Try it cell uses an editable variable), and the test set is used only in the Results section.
 
 ## Dataset
 
