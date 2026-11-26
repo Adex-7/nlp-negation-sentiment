@@ -1,0 +1,8 @@
+source,label,raw,empty_removed,duplicate_copies_removed,conflict_removed,final
+amazon,Negative,500,0,4,0,496
+amazon,Positive,500,0,9,0,491
+imdb,Negative,500,0,2,0,498
+imdb,Positive,500,0,2,0,498
+yelp,Negative,500,0,3,0,497
+yelp,Positive,500,0,1,0,499
+all,all,3000,0,21,0,2979

@@ -1,0 +1,5 @@
+outcome,count,share
+both right,67,0.7204
+only TF-IDF + LR right,5,0.0538
+only Embeddings + LR right,16,0.1720
+both wrong,5,0.0538

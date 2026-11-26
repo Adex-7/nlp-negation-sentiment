@@ -1,0 +1,7 @@
+author,text,true_label,m1_prediction,m1_p_positive,m2_prediction,m2_p_positive,is_negation,m1_correct,m2_correct
+Ahmed Alshehri,"The battery is not bad at all, it easily lasts me two full days.",Positive,Negative,0.0085,Positive,0.7723,True,False,True
+Ahmed Alshehri,"I expected a lot from this movie, but honestly it was not worth the ticket.",Negative,Negative,0.0412,Negative,0.0083,True,True,True
+Yasir Alghamdi,The waiter never smiled once and our food arrived cold.,Negative,Negative,0.1692,Negative,0.0024,True,True,True
+Yasir Alghamdi,I didn't think such a cheap charger could work this well.,Positive,Negative,0.0895,Negative,0.2714,True,False,False
+Walid Alzahrani,"Nothing about this phone case feels cheap, I really love it.",Positive,Negative,0.4724,Negative,0.3670,True,False,False
+Walid Alzahrani,"The trailer looked great, but the acting in the film was painfully weak.",Negative,Positive,0.5587,Negative,0.1289,False,False,True
