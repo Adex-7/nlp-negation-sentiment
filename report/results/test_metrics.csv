@@ -1,0 +1,4 @@
+method,full_accuracy,full_macro_f1,full_n,negation_accuracy,negation_macro_f1,negation_n,non_negation_accuracy,non_negation_macro_f1,non_negation_n
+TF-IDF + LR,0.8143,0.8142,447,0.7742,0.6457,93,0.8249,0.8181,354
+Embeddings + LR,0.9329,0.9329,447,0.8925,0.8408,93,0.9435,0.9424,354
+Majority baseline,0.5011,0.3338,447,0.7957,0.4431,93,0.5763,0.3656,354

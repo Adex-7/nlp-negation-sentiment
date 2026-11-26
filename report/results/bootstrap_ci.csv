@@ -1,0 +1,3 @@
+subset,n,m1_macro_f1,m2_macro_f1,observed_diff_m2_minus_m1,ci95_low,ci95_high,interval_includes_0,share_resamples_m2_better
+full,447,0.8142,0.9329,0.1187,0.0797,0.1589,False,1.0000
+negation,93,0.6457,0.8408,0.1950,0.0661,0.3339,False,0.9980

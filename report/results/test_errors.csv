@@ -1,0 +1,101 @@
+text,true_label,m1_prediction,m1_p_positive,m2_prediction,m2_p_positive,is_negation,source
+"And the drinks are WEAK, people!",Negative,Positive,0.7217,Negative,0.0773,False,yelp
+The only consistent thread holding the series together were the amazing performances of Leni Parker and Anita LaSelva as the two Taelons in quiet idealogical conflict.,Negative,Positive,0.8064,Positive,0.9756,False,imdb
+So in a nutshell: 1) The restaraunt smells like a combination of a dirty fish market and a sewer.,Negative,Positive,0.7598,Negative,0.0069,False,yelp
+The soundtrack sucked.,Negative,Positive,0.7536,Negative,0.0051,False,imdb
+However I needed some better instructions.,Negative,Positive,0.6648,Negative,0.0721,False,amazon
+"This movie suffered because of the writing, it needed more suspense.",Negative,Positive,0.8078,Negative,0.2984,False,imdb
+I've owned this phone for 7 months now and can say that it's the best mobile phone I've had.,Positive,Negative,0.3809,Positive,0.6719,False,amazon
+If you want a sandwich just go to any Firehouse!!!!!,Positive,Positive,0.6885,Negative,0.1396,False,yelp
+I usually don't like headbands but this one is very lightweight & doesn't mess up my hair.,Positive,Negative,0.0408,Positive,0.7563,True,amazon
+Cheap but hey it works.. Was pleasantly suprised given the low cost of this item.,Positive,Negative,0.1798,Positive,0.8238,False,amazon
+He came running after us when he realized my husband had left his sunglasses on the table.,Positive,Negative,0.3518,Positive,0.5024,False,yelp
+"In the span of an hour, I had two people exclaim ""Whoa - is that the new phone on TV?!?",Positive,Positive,0.6823,Negative,0.1530,False,amazon
+"The puppets look really cheesy , not in a good way like in the Puppet Master 80's flicks.",Negative,Positive,0.5857,Negative,0.0930,True,imdb
+"I know that Jim O'Connor was very energetic and that nobody could be as much as him, but George was well dull.",Negative,Positive,0.6472,Positive,0.6897,True,imdb
+"If you want a movie that's not gross but gives you some chills, this is a great choice.",Positive,Negative,0.3906,Positive,0.9611,True,imdb
+If it was to turn my good day feeling into a night of disturbing memories than I guess he succeeded.,Negative,Positive,0.8143,Positive,0.5610,False,imdb
+"As they say in Canada, This is the fun game, aye.",Positive,Positive,0.9161,Negative,0.4979,False,imdb
+The Heart Attack Grill in downtown Vegas is an absolutely flat-lined excuse for a restaurant.,Negative,Positive,0.6218,Negative,0.0552,False,yelp
+Gets a signal when other Verizon phones won't.,Positive,Negative,0.1242,Negative,0.2665,True,amazon
+Its a total package.,Positive,Negative,0.0851,Positive,0.9119,False,amazon
+Everything stinks.,Negative,Positive,0.9136,Negative,0.0016,False,imdb
+You won't be disappointed.,Positive,Negative,0.0247,Positive,0.9703,True,yelp
+So just beware.,Negative,Positive,0.6680,Positive,0.5257,False,amazon
+"too bad cause I know it's family owned, I really wanted to like this place.",Negative,Positive,0.5085,Negative,0.2053,False,yelp
+"It was forced, like everything in this movie.",Negative,Positive,0.8423,Negative,0.0218,False,imdb
+Seafood was limited to boiled shrimp and crab legs but the crab legs definitely did not taste fresh.,Negative,Positive,0.7027,Negative,0.0221,True,yelp
+"Despite how hard I rate businesses, its actually rare for me to give a 1 star.",Negative,Positive,0.6547,Negative,0.0909,False,yelp
+You can't beat that.,Positive,Negative,0.3351,Negative,0.3478,True,yelp
+"What SHOULD have been a hilarious, yummy Christmas Eve dinner to remember was the biggest fail of the entire trip for us.",Negative,Positive,0.7534,Negative,0.0077,False,yelp
+There's barely a boring moment in the film and there are plenty of humorous parts.,Positive,Negative,0.2516,Positive,0.9675,False,imdb
+Their frozen margaritas are WAY too sugary for my taste.,Negative,Positive,0.5707,Negative,0.0939,False,yelp
+Hard to judge whether these sides were good because we were grossed out by the melted styrofoam and didn't want to eat it for fear of getting sick.,Negative,Negative,0.2483,Positive,0.6674,True,yelp
+I ordered this product first and was unhappy with it immediately.,Negative,Positive,0.5591,Negative,0.0141,False,amazon
+The warm beer didn't help.,Negative,Positive,0.5182,Negative,0.0028,True,yelp
+"However, after finally watching this film, I realized that not only had I had a closed mind to the brilliance it depicts, I also found myself watching it over and over again.",Positive,Negative,0.2576,Positive,0.9747,True,imdb
+"I felt asleep the first time I watched it, so I can recommend it for insomniacs.",Negative,Positive,0.5267,Positive,0.9874,False,imdb
+But I thought his acting was skilled.,Positive,Negative,0.2959,Negative,0.2035,False,imdb
+Linked to my phone without effort.,Positive,Negative,0.4236,Negative,0.4083,True,amazon
+Phone now holds charge like it did when it was new.,Positive,Negative,0.4341,Positive,0.8372,False,amazon
+"On the ground, right next to our table was a large, smeared, been-stepped-in-and-tracked-everywhere pile of green bird poop.",Negative,Positive,0.8542,Negative,0.0400,False,yelp
+"And, FINALLY, after all that, we get to an ending that would've been great had it been handled by competent people and not Jerry Falwell.",Negative,Positive,0.5936,Positive,0.6790,True,imdb
+The dialogue is atrocious.,Negative,Positive,0.5980,Negative,0.0056,False,imdb
+"But, in any case, the best part is, you can download these pictures to your laptop using IR, or even send pictures from your laptop to the phone.",Positive,Negative,0.3761,Positive,0.6781,False,amazon
+the movie is littered with overt racial slurs towards the black cast members and in return the whites are depicted as morons and boobs.,Negative,Positive,0.6564,Negative,0.0369,False,imdb
+Anne Heche was utterly convincing.,Positive,Negative,0.1395,Positive,0.9879,False,imdb
+What on earth is Irons doing in this film?,Negative,Positive,0.8485,Negative,0.1574,False,imdb
+People couldnt hear me talk and I had to pull out the earphone and talk on the phone.,Negative,Positive,0.5984,Negative,0.0203,True,amazon
+"Overall, I don't think that I would take my parents to this place again because they made most of the similar complaints that I silently felt too.",Negative,Positive,0.5221,Negative,0.1312,True,yelp
+It is unusable in a moving car at freeway speed.,Negative,Positive,0.7723,Negative,0.0310,False,amazon
+It really created a unique feeling though.,Positive,Positive,0.6015,Negative,0.3987,False,imdb
+"I started this review with two stars, but I'm editing it to give it only one.",Negative,Positive,0.5408,Positive,0.5099,False,yelp
+The kids play area is NASTY!,Negative,Positive,0.6632,Negative,0.0266,False,yelp
+"Actually, the graphics were good at the time.",Positive,Positive,0.5565,Negative,0.0877,False,imdb
+It's a shame to see good actors like Thomerson and James make a living in a mess like this.,Negative,Positive,0.9078,Negative,0.0932,False,imdb
+My phone doesn't slide around my car now and the grip prevents my phone from slipping out of my hand.,Positive,Negative,0.2274,Positive,0.7916,True,amazon
+Waitress was good though!,Positive,Positive,0.8626,Negative,0.1579,False,yelp
+Better than expected.,Positive,Negative,0.3829,Positive,0.9007,False,amazon
+The only place good for this film is in the garbage.,Negative,Positive,0.8154,Negative,0.0777,False,imdb
+"Some applause should be given to the ""prelude"" however.",Positive,Negative,0.1151,Positive,0.8514,False,imdb
+The plastic breaks really easy on this clip.,Negative,Positive,0.6379,Negative,0.4883,False,amazon
+Lasted one day and then blew up.,Negative,Positive,0.6864,Negative,0.0211,False,amazon
+"Sadly, Gordon Ramsey's Steak is a place we shall sharply avoid during our next trip to Vegas.",Negative,Positive,0.7358,Negative,0.0189,False,yelp
+The shrimp tender and moist.,Positive,Negative,0.4879,Positive,0.6446,False,yelp
+Restored my phone to like new performance.,Positive,Negative,0.4603,Positive,0.7725,False,amazon
+"At any rate this film stinks, its not funny, and Fulci should have stayed with giallo and supernatural zombie movies.",Negative,Positive,0.7578,Negative,0.0121,True,imdb
+"Lastly, the mozzarella sticks, they were the best thing we ordered.",Positive,Negative,0.4024,Positive,0.9658,False,yelp
+They keep getting better and better (this is my third one and I've had numerous Palms too).,Positive,Negative,0.1618,Positive,0.9610,False,amazon
+I advise you to look out for it.,Positive,Negative,0.3402,Positive,0.8496,False,imdb
+Those phones are working just fine now.,Positive,Positive,0.6055,Negative,0.1934,False,amazon
+"He can bore you to pieces, and kill the momentum of a movie, quicker than anyone else.",Negative,Positive,0.5784,Positive,0.5249,False,imdb
+"One nice thing was that they added gratuity on the bill since our party was larger than 6 or 8, and they didn't expect more tip than that.",Positive,Negative,0.4147,Positive,0.8478,True,yelp
+"This item is great, installed it, let it charged up overnite and it has been working good every since with no problems",Positive,Positive,0.9158,Negative,0.1962,True,amazon
+Eclectic selection.,Positive,Negative,0.3382,Positive,0.8671,False,yelp
+Food was so gooodd.,Positive,Negative,0.4028,Positive,0.9644,False,yelp
+"The handsfree part works fine, but then the car tries to download the address book, and the Treo reboots.Overall, I still rate this device high.",Positive,Positive,0.8729,Negative,0.2731,False,amazon
+Never heard of any of them except Cole who was totally unbelievable in the part.,Negative,Negative,0.2012,Positive,0.5581,True,imdb
+":-)Oh, the charger seems to work fine.",Positive,Negative,0.4580,Positive,0.8827,False,amazon
+"The performances are real and gripping, the crocdodile is extremely well done, indeed if the Black Water website is to be believed that's because they used real crocs and the swamp location is fabulous.",Positive,Negative,0.4699,Positive,0.9392,False,imdb
+The commercials are the most misleading.,Negative,Positive,0.7530,Negative,0.0090,False,amazon
+The battery runs down quickly.,Negative,Positive,0.5723,Negative,0.0378,False,amazon
+"I was proven dead wrong by this sushi bar, not only because the quality is great, but the service is fast and the food, impeccable.",Positive,Negative,0.3689,Positive,0.5400,True,yelp
+I am a fan of his ... This movie sucked really bad.,Negative,Negative,0.0357,Positive,0.6382,False,imdb
+Overall I was not impressed and would not go back.,Negative,Negative,0.0911,Positive,0.6789,True,yelp
+See both films if you can.,Positive,Positive,0.8030,Negative,0.4948,False,imdb
+":) Anyway, the plot flowed smoothly and the male-bonding scenes were a hoot.",Positive,Negative,0.0916,Positive,0.9983,False,imdb
+It was a pale color instead of nice and char and has NO flavor.,Negative,Positive,0.8793,Negative,0.0138,True,yelp
+The nokia CA-42 USB cable did not work with my phone.,Negative,Negative,0.0597,Positive,0.6004,True,amazon
+Bacon is hella salty.,Positive,Positive,0.5476,Negative,0.1161,False,yelp
+This fixes all the problems.,Positive,Negative,0.4140,Negative,0.1821,False,amazon
+"I'm terribly disappointed that this film would receive so many awards and accolades, especially when there are far more deserving works of film out there.",Negative,Positive,0.6869,Negative,0.1354,False,imdb
+"I have this phone and it is a thorn in my side, I really abhor it.",Negative,Positive,0.7417,Negative,0.0107,False,amazon
+BLACK WATER is a thriller that manages to completely transcend it's limitations (it's an indie flick) by continually subverting expectations to emerge as an intense experience.,Positive,Negative,0.1675,Positive,0.7318,False,imdb
+"While you don't yet hear Mickey speak, there are tons of sound effects and music throughout the film--something we take for granted now but which was a huge crowd pleaser in 1928.",Positive,Negative,0.2779,Positive,0.8882,True,imdb
+And it was way to expensive.,Negative,Positive,0.6420,Negative,0.0221,False,yelp
+I seriously cannot believe that the owner has so many unexperienced employees that all are running around like chickens with their heads cut off.,Negative,Positive,0.6655,Negative,0.0085,True,yelp
+Due to this happening on every call I was forced to stop using this headset.,Negative,Positive,0.8168,Negative,0.0599,False,amazon
+I had to go to a store and bought a new NOKIA phone which is working great.,Positive,Positive,0.6466,Negative,0.1661,False,amazon
+"The color is even prettier than I thought it would be, and the graphics are incredibly sharp.",Positive,Negative,0.4638,Positive,0.9968,False,amazon
+"first of all, there are enough racial stereotypes and racial jokes to offend everyone.",Negative,Positive,0.5910,Negative,0.1494,False,imdb
+The guy who said he's had better dialogue with his potted plants has it right.,Negative,Positive,0.9143,Negative,0.1705,False,imdb
