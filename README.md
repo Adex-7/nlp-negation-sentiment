@@ -6,11 +6,11 @@ Instructor: Dr. Mohammed Mosuily. Option 2: Review Sentiment Analysis.
 **Experimental question:** Which method classifies short review sentences containing negation more reliably:
 TF-IDF with logistic regression or pretrained sentence embeddings with logistic regression?
 
-| Member | Student ID | Role |
+| Member | Student ID | Responsibilities |
 |---|---|---|
-| Ahmed Alshehri (Team Leader) | 2230002008 | Notebook / code |
-| Yasir Alghamdi | 2230004157 | Project report and appendix |
-| Walid Alzahrani | 2230007172 | Code and report review, presentation slides |
+| Ahmed Alshehri (Team Leader) | 2230002008 | Data acquisition, cleaning, duplicate checks and train/development/test split; definition of the negation subset; coordination of the submission and GitHub repository |
+| Walid Alzahrani | 2230007172 | Method 1 (TF-IDF with logistic regression), settings chosen on development data, accuracy and macro F1 evaluation code, presentation slides, review of the final report |
+| Yasir Alghamdi | 2230004157 | Method 2 (pretrained sentence embeddings with a classifier), "Try it" cell with empty-input handling, error analysis |
 
 ## Repository layout
 
