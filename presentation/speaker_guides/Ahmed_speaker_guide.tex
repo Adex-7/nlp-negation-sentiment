@@ -1,0 +1,136 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage[most]{tcolorbox}
+\usepackage[hidelinks]{hyperref}
+\usepackage{parskip}
+
+\definecolor{partA}{HTML}{2F5E8C}
+\definecolor{partW}{HTML}{B85808}
+\definecolor{partY}{HTML}{237023}
+\definecolor{soft}{HTML}{F4F4F2}
+
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\setlist{itemsep=2pt,topsep=3pt}
+
+% One box per slide: #1 slide number, #2 title, #3 time
+\newtcolorbox{slidebox}[3]{breakable, enhanced, colback=white, colframe=partA,
+  fonttitle=\bfseries\large, title={Slide #1: #2 \hfill \normalfont\small about #3},
+  boxrule=0.8pt, arc=2pt, left=8pt, right=8pt, top=6pt, bottom=6pt, before skip=10pt, after skip=10pt}
+\newcommand{\say}[1]{\begin{tcolorbox}[colback=soft, colframe=soft, boxrule=0pt, arc=2pt, left=6pt, right=6pt]\textit{#1}\end{tcolorbox}}
+\newcommand{\lbl}[1]{\par\smallskip\textbf{\color{partA}#1}\par}
+
+\begin{document}
+\begin{center}{\LARGE\bfseries Ahmed Alshehri: Part 1, Problem and data}\\[4pt]{\large Group 10 \textperiodcentered{} Negation in Short Reviews \textperiodcentered{} Speaker guide}\end{center}
+
+\noindent\textbf{Your part:} Part 1, Problem and data (slides 1--6), about 3 minutes. You open the talk and hand over to Walid.\\
+\textbf{Your code:} notebook Sections 1 and 2 (Setup and Data), plus the bootstrap check in Section 5.
+
+\section*{Overview}
+\begin{tabularx}{\linewidth}{@{}l l X l@{}}
+\toprule
+Slide & Time & Notebook link & Output file \\
+\midrule
+1 Title & 20 s & -- & -- \\
+2 Why negation is hard & 35 s & -- (motivation) & -- \\
+3 Our question and plan & 35 s & Section 3 and 4 headings (both pipelines) & -- \\
+4 The dataset & 30 s & Section 2: loading and cleaning cells & \code{fig01}, \code{dataset_summary.csv} \\
+5 Split and negation subset & 35 s & Section 2: split cell, \code{has_negation} cell & \code{fig03}, \code{split_summary.csv} \\
+6 How we compare & 40 s & \code{evaluate} (Section 3), baseline (Section 5) & \code{test_metrics.csv} \\
+\bottomrule
+\end{tabularx}
+
+\begin{slidebox}{1}{Title}{20 s}
+\lbl{On the slide}
+Project title, the three names and IDs, Group 10, section 9MA2, Dr.\ Mohammed Mosuily, Option 2.
+\lbl{What to say}
+\say{Good morning. We are Group 10: Ahmed, Walid and Yasir. Our project is Option 2, review sentiment analysis, and our topic is negation in short reviews. I will introduce the problem, the data and how we compare the methods. Walid then presents Method 1, TF-IDF. Yasir presents Method 2, the results and the conclusion.}
+\lbl{What to do}
+Stand next to the screen. Say each name clearly so the instructor connects names to faces.
+\end{slidebox}
+
+\begin{slidebox}{2}{Why negation is hard}{35 s}
+\lbl{On the slide}
+Four example sentences. The negation words are highlighted in yellow.
+\lbl{What to say}
+\say{In short reviews, one small word can reverse the meaning. ``The food was good'' is positive; add ``not'' and it becomes negative. ``The battery is not bad at all'' is positive, even though it contains the word ``bad''. A model that only counts words can get these wrong. This matters for anyone who sorts many short reviews automatically, like shops or review apps.}
+\lbl{Linked code}
+None directly. ``The battery is not bad at all'' is your own original example in \code{data/original_examples.csv}: on it TF-IDF was wrong (P(Positive) $= 0.01$) and the embeddings were right (0.77).
+\end{slidebox}
+
+\begin{slidebox}{3}{Our question and plan}{35 s}
+\lbl{On the slide}
+The question, and two pipelines that differ only in the coloured box.
+\lbl{What to say}
+\say{Our question: which method classifies short review sentences with negation more reliably? We did not assume the answer. Both methods turn the sentence into numbers and then use the same logistic regression. Only the coloured box changes: TF-IDF word weights in Method 1, a pretrained sentence encoder in Method 2. That makes the comparison fair. All settings are chosen on the dev set, and the test set is used only once, at the end.}
+\lbl{What to do}
+Point at the orange box, then the green box.
+\lbl{Linked code}
+Section 3 (Method 1) and Section 4 (Method 2) both use \code{LogisticRegression(C=..., max_iter=1000, random_state=RANDOM_STATE)}. The test set is first touched in Section 5 (``The test set is used here for the first time'').
+\end{slidebox}
+
+\begin{slidebox}{4}{The dataset}{30 s}
+\lbl{On the slide}
+Dataset facts on the left, Figure 1 (class counts per source) on the right.
+\lbl{What to say}
+\say{We used the UCI Sentiment Labelled Sentences dataset: 3,000 sentences, 1,000 each from Amazon, IMDb and Yelp, labelled positive or negative. 19 sentences appeared more than once, so we removed the 21 extra copies. That leaves 2,979 sentences, almost exactly half positive and half negative in every source. The median length is 10 words.}
+\lbl{Linked code (Section 2, Data)}
+\begin{itemize}
+  \item Loading: cell starting \code{rows = []}; it reads each line as sentence, TAB, label. Result: 3,000 rows, 0 unparsed, 0 empty.
+  \item Cleaning: \code{normalize_text} (Section 1 helper) fixes spacing; the duplicates cell uses a lower-case key, so ``Great phone!'' and ``great phone!'' count as the same. No duplicate had conflicting labels.
+  \item Figure: \code{fig01_class_counts_by_source.png}; table: \code{dataset_summary.csv}.
+\end{itemize}
+\end{slidebox}
+
+\begin{slidebox}{5}{Split and the negation subset}{35 s}
+\lbl{On the slide}
+Split table, the cue list, Figure 3 (label balance with and without negation), and the 77.4\% fact.
+\lbl{What to say}
+\say{We split 70/15/15, stratified, with a fixed seed: 2,085 train, 447 dev for choosing settings, 447 test used only once. A sentence is in the negation subset if it contains a cue like not, never, nothing, without or n't. We fixed this list on 23 November, before any test result. The test set has 93 negation sentences. Important: 77.4\% of training sentences with negation are negative, against 41.5\% without. So a model could learn the shortcut ``negation means negative''. That is why we use a baseline, which I explain next.}
+\lbl{Linked code}
+\begin{itemize}
+  \item Split cell: \code{train_test_split(df, test_size=0.30, stratify=..., random_state=RANDOM_STATE)}, then the 30\% is split 50/50 into dev and test. Duplicates are removed before this, so no sentence is in two splits. Output: \code{split_summary.csv}.
+  \item Negation cell: \code{NEGATION_WORDS} and \code{has_negation(text)}. It also catches words ending in n't, and spellings without the apostrophe (dont, didnt, wont, ...).
+  \item Figure: \code{fig03_negation_label_balance.png}.
+\end{itemize}
+\end{slidebox}
+
+\begin{slidebox}{6}{How we compare the two methods}{40 s}
+\lbl{On the slide}
+Four numbered ideas (accuracy, macro F1, majority baseline, bootstrap) and the ``Always Negative'' example: accuracy 0.796, macro F1 0.443.
+\lbl{What to say}
+\say{We score both methods the same way, on the full test set and on the negation subset. Accuracy is the share of correct predictions. Macro F1 computes F1 for each class and averages them, so both classes count equally. Why not only accuracy? A baseline that always says ``Negative'' gets 0.796 accuracy on the negation sentences, but only 0.443 macro F1. It understands nothing, and macro F1 shows that. Finally, the test set is small, so we use a bootstrap to check if the gap between the methods could be luck. Yasir shows that result at the end. Now Walid presents Method 1.}
+\lbl{Linked code}
+\begin{itemize}
+  \item \code{evaluate(y_true, y_pred)} at the start of Section 3 (written by Walid): accuracy and \code{f1_score(..., average="macro")}.
+  \item Baseline in the first cell of Section 5: for each subset, it always predicts the most common \emph{training} label of that subset (full: Negative, negation: Negative, no negation: Positive).
+  \item Bootstrap (your code, Section 5, item 4): \code{N_BOOTSTRAP = 1000} resamples of the test sentences with replacement; the 95\% interval is the 2.5th to 97.5th percentile of the differences. Output: \code{bootstrap_ci.csv}, \code{fig08}.
+\end{itemize}
+\lbl{What to do}
+Hand over clearly: \textit{``Now Walid presents Method 1.''}
+\end{slidebox}
+
+\section*{Questions you may get}
+\begin{description}[style=nextline]
+  \item[How did you prevent train/test overlap?] We removed all duplicate copies before splitting (lower-case match), then split once with a fixed seed. The test set was used only in Section 5, after every setting was fixed on dev.
+  \item[How was the negation list chosen, and why fix it before testing?] Common English negation words plus n't forms and the apostrophe-less spellings that appear in this data. We fixed it on 23 Nov before testing, so we could not adjust it to make the results look better.
+  \item[What does the list miss?] Words like ``hardly'' or ``barely'', and it also counts sentences where the cue does not change the sentiment. We say this in the limitations.
+  \item[Why a baseline per subset?] Because 77.4\% of negation sentences are negative, ``always Negative'' already gets 0.796 accuracy there. A real method must beat that on macro F1.
+  \item[What does the bootstrap show?] Both 95\% intervals are above 0 (full: +0.080 to +0.159; negation: +0.066 to +0.334), so the embeddings are better and it is not luck. The negation interval is wide because it rests on only 93 sentences.
+\end{description}
+
+\section*{Before the presentation (everyone)}
+\begin{itemize}
+  \item Open \code{presentation/NLP_Presentation_Group10.pptx}. Your slides are the section with your name in the left thumbnail pane. The speaker notes under each slide repeat the script below.
+  \item Rehearse together with a timer. The whole talk must stay under 12 minutes, including the live demo.
+  \item Every number on the slides comes from \code{report/results/} (the committed run). If the notebook is run again on another machine, a few probabilities can change in the last decimals; the slide numbers stay the official ones.
+  \item After the talk, each of us gets about 2 minutes of individual questions. The marks check that you can (1) explain your own code or method and (2) explain a result or an error.
+\end{itemize}
+
+\end{document}
